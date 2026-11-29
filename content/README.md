@@ -40,7 +40,7 @@ Each project file lists its headings at the top so this is easy to check.
 | 3 | [77th NADA School Festival](projects/nada-school-festival.md) | Reopening the festival to everyone meant its identity had to work for two audiences at once, so I built it from one logo and tested it with both until it did. |
 
 Removed from the site (2026-11-17): European Football Competitiveness (files kept, unlinked).
-Moved to About → Other Work, not yet written: Convertible Table, Selected Visual Work.
+Moved to Playground → Other Work, not yet written: Convertible Table, Selected Visual Work.
 
 ## Across the portfolio
 

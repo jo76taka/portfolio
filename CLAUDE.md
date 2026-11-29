@@ -54,7 +54,7 @@
 ## Project selection (decided 2026-11-17)
 - Projects page (in order): myPOMO, Elementals, 77th NADA School Festival
   (home "Main Projects" shows the same three)
-- Convertible Table and Selected Visual Work live in About → "Other Work", not on the Projects page
+- Convertible Table and Selected Visual Work live on the Playground page → "Other Work" (moved from About 2026-11-28), not on the Projects page
 - European Football removed from the site (page/content files kept but unlinked)
 
 ## Other project candidates
@@ -104,13 +104,13 @@
   plus futura-pt-condensed 400/700 and futura-pt-bold 700; jo76taka.github.io must be on the kit's allowed domains),
   with Jost (Google Fonts) kept as fallback
 - Hosting: GitHub Pages (account jo76taka)
-- Pages: index / projects / about (incl. skills + interests) / contact, projects/*.html
+- Pages: index / about (incl. skills + interests) / projects / playground (Other Work) / contact, projects/*.html
 - Layout (decided 2026-11-16): 60px left/right page margin on every page (`--gutter`, 20px on phones);
-  nav order Home / Project / About / Contact, fixed at top, #000A15 at 60% once scrolled,
-  hides while scrolling and reappears when scrolling stops (js/nav.js); full-screen home hero
+  nav order (2026-11-28) Home / About / Project / Playground / Contact, same nav on every page, fixed at top, #000A15 at 60% once scrolled,
+  hides while scrolling and reappears when scrolling stops (js/nav.js); full-screen home hero; About / Project / Playground / Contact have no navy banner or page title (2026-11-28), their nav has a navy gradient background (#000A15 to #045181, same as the Home hero)
 - `.ph` = image placeholder, `.todo` = highlighted text still to confirm
 - Case study structure (decided 2026-11-18, from DSGN 370 guest panel; myPOMO is the reference):
-  back link (← All projects, or ← About for Other Work) → hero → statement + summary block
+  back link (← All projects, or ← Playground for Other Work) → hero → statement + summary block
   (Problem / Solution / Outcome + Role, Team, Timeline, Domain, Methods tags, Tools) →
   Problem (with evidence) → Insight → Design Response → Process → Outcome (Result / What I Learned / Next).
   Section h2s carry the orange highlight bar (`<h2><span class="hl">`); case study headers are shortened.

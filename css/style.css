@@ -46,9 +46,24 @@ input[type="submit"], input[type="button"], input[type="checkbox"], input[type="
 .site-header {
   background: linear-gradient(180deg, var(--navy-top) 0%, var(--navy-bottom) 100%);
   color: #fff;
-  /* top padding leaves room for the fixed nav (40px offset + ~41px link height) */
+  /* top padding leaves room for the fixed nav (32px offset + ~41px link height) */
   padding: 88px var(--gutter) 96px;
 }
+
+/* About / Project / Playground / Contact: no navy banner, just space for the fixed nav
+   (32 + 41 + 32 = 105px). The nav itself carries a solid navy background there,
+   at the top of the page and while scrolling. */
+.site-header--plain {
+  background: none;
+  color: var(--ink);
+  padding: 105px 0 0;
+}
+.site-header--plain .nav,
+.site-header--plain .nav.is-solid {
+  background: linear-gradient(180deg, #000a15 0%, #045181 100%); /* same as the Home hero */
+}
+/* Tighter gap between the nav bar and the first section on these pages */
+.site-header--plain + main > .section:first-child { padding-top: clamp(40px, 5vw, 64px); }
 
 /* One fixed nav for every page (Figma 182:41: top 40, left 60, gap 60).
    js/nav.js hides it while scrolling and brings it back when scrolling stops. */
@@ -60,12 +75,12 @@ input[type="submit"], input[type="button"], input[type="checkbox"], input[type="
   z-index: 100;
   display: flex;
   flex-wrap: wrap;
-  gap: clamp(24px, 4.7vw, 60px);
-  padding: 40px var(--gutter) 16px;
-  transition: transform 0.35s ease, background-color 0.3s ease, padding 0.3s ease;
+  gap: clamp(16px, 3.9vw, 50px);
+  padding: 32px var(--gutter);
+  transition: transform 0.35s ease, background-color 0.3s ease;
 }
+/* Same size as at the top of the page; only the background is added once scrolled. */
 .nav.is-solid {
-  padding-top: 16px;
   background: rgba(0, 10, 21, 0.6); /* #000A15 at 60% */
   -webkit-backdrop-filter: blur(12px);
   backdrop-filter: blur(12px);
@@ -76,8 +91,9 @@ input[type="submit"], input[type="button"], input[type="checkbox"], input[type="
 .nav a {
   color: rgba(255, 255, 255, 0.6);
   text-decoration: none;
-  font-size: clamp(18px, 2vw, 25.6px);
-  line-height: 1.6;
+  /* Figma 278:1304: Futura PT Book 30 / 41 */
+  font-size: clamp(18px, 2.34vw, 30px);
+  line-height: 1.365;
   transition: color 0.2s;
 }
 .nav a:hover, .nav a[aria-current="page"] { color: #fff; }
@@ -122,52 +138,45 @@ input[type="submit"], input[type="button"], input[type="checkbox"], input[type="
   left: var(--gutter);
   bottom: clamp(32px, 8.75svh, 88px);
   margin: 0;
-  /* Figma 182:40: Futura PT Medium 120 / 110 in a 1280 x 720 frame */
+  /* Figma 278:1358: Futura PT Book 120 / 110 in a 1280 x 720 frame */
   font-size: clamp(56px, min(9.375vw, 16.7svh), 120px);
-  font-weight: 500;
+  font-weight: 400;
   line-height: 0.917;
   color: rgba(255, 255, 255, 0.72);
   z-index: 1;
 }
 .hero-tagline {
   position: absolute;
-  top: 41%;
-  /* The first highlight bar sticks out 0.13em past the text; offset the text so the
+  top: 34%; /* 245 / 720 */
+  /* The first highlight bar sticks out 0.17em past the text; offset the text so the
      bar's right edge (not the copy's) sits on the 60px margin. */
-  right: calc(var(--gutter) + 0.13em);
+  right: calc(var(--gutter) + 0.17em);
   margin: 0;
-  /* Futura PT Book; 96px max = 0.8 x the 120px name */
-  font-size: clamp(36px, min(7.5vw, 13.3svh), 96px);
-  font-weight: 400;
-  line-height: 1.2;
+  /* Figma 278:1355: Futura PT Medium 100 / 115 */
+  font-size: clamp(36px, min(7.8vw, 13.9svh), 100px);
+  font-weight: 500;
+  line-height: 1.149;
   z-index: 1; /* own stacking context so the highlight sits behind the text, above the gradient */
 }
+.tagline-inner { position: relative; display: block; white-space: nowrap; }
 
-/* Orange highlight bars (Figma 208:2, 208:5): 20px-tall parallelograms behind each line
-   at 75px type, starting 25px left of the text. They wipe in left to right on load. */
+/* Orange highlight bars (Figma 293:29, 293:30): 26px-tall parallelograms at 100px type,
+   starting 32px left of the text. They wipe in left to right on load. */
 .hero-tagline .hl {
-  position: relative;
-  display: block;
-  width: fit-content;
-}
-.hero-tagline .hl::before {
-  content: "";
   position: absolute;
   z-index: -1;
-  top: 0.75em;
-  left: -0.33em;
-  right: var(--hl-extend);
-  height: 0.267em;
+  left: -0.32em;
+  height: 0.26em;
   background: var(--hl-img) center / 100% 100% no-repeat;
   clip-path: inset(0 100% 0 0);
   animation: hl-wipe 0.8s cubic-bezier(0.65, 0, 0.35, 1) forwards;
   animation-delay: var(--hl-delay);
 }
-.hero-tagline .hl-1 { --hl-img: url("../images/hero/highlight-1.svg"); --hl-extend: -0.13em; --hl-delay: 0.4s; }
-.hero-tagline .hl-2 { --hl-img: url("../images/hero/highlight-2.svg"); --hl-extend: -0.32em; --hl-delay: 0.75s; }
+.hero-tagline .hl-1 { --hl-img: url("../images/hero/highlight-1.svg"); --hl-delay: 0.4s; top: 0.72em; width: 7.29em; }
+.hero-tagline .hl-2 { --hl-img: url("../images/hero/highlight-2.svg"); --hl-delay: 0.75s; top: 1.87em; width: 6.3em; }
 @keyframes hl-wipe { to { clip-path: inset(0 0 0 0); } }
 @media (prefers-reduced-motion: reduce) {
-  .hero-tagline .hl::before { animation: none; clip-path: none; }
+  .hero-tagline .hl { animation: none; clip-path: none; }
 }
 
 /* Phones and tall/narrow windows: stack portrait above the tagline. */
@@ -175,7 +184,7 @@ input[type="submit"], input[type="button"], input[type="checkbox"], input[type="
   .hero { height: auto; min-height: 100svh; display: flex; flex-direction: column; }
   .hero-photo { position: relative; left: 0; width: 100%; height: min(120vw, 72svh); overflow: hidden; }
   .hero-name { bottom: auto; top: calc(min(120vw, 72svh) - 2.3em); }
-  .hero-tagline { position: relative; top: auto; right: auto; flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 40px var(--gutter) 64px; }
+  .hero-tagline { position: relative; top: auto; right: auto; flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 40px var(--gutter) 64px; }
 }
 
 /* ---------- Sections ---------- */
@@ -312,6 +321,7 @@ figcaption { font-size: 14px; color: var(--muted); margin-top: 10px; }
 .bio .ph { --ratio: 400 / 520; }
 .bio-photo { display: block; width: 100%; aspect-ratio: 400 / 520; object-fit: cover; object-position: 50% 50%; }
 .bio h2 { font-size: clamp(36px, 4vw, 48px); font-weight: 400; margin: 8px 0 16px; }
+.bio .lead { font-size: clamp(18px, 1.9vw, 24px); max-width: none; } /* About bio body: 24px on desktop, runs to the right page margin */
 @media (max-width: 800px) { .bio { grid-template-columns: 1fr; gap: 32px; } }
 
 .rows { margin-top: 16px; }
@@ -351,20 +361,33 @@ figcaption { font-size: 14px; color: var(--muted); margin-top: 10px; }
 .phones figure { width: min(100%, 300px); text-align: center; }
 .phones img { width: 100%; }
 
-/* ---------- Home sections (Figma 182:52) ---------- */
-.home-philosophy { padding-top: 40px; }
-.home-projects { padding-top: 100px; }
-.home-philosophy .statement { max-width: none; }
-/* Key terms in Futura PT Book (400) against the Light (300) body; highlights in orange */
+/* ---------- Home sections (Figma 278:1304) ---------- */
+.home-philosophy { padding-top: 43px; }
+.home-projects { padding-top: 96px; }
+.section.home-projects:last-of-type { padding-bottom: 42px; } /* + footer's 120px = 162px in Figma */
+/* Futura PT Light 40 / 56, full width between the 60px margins;
+   key terms in Futura PT Book (400) */
+.home-philosophy .statement {
+  max-width: none;
+  font-size: clamp(24px, 3.125vw, 40px);
+  line-height: 1.4;
+}
 .home-philosophy .statement strong { font-weight: 400; }
-.home-philosophy .statement .accent { font-weight: 400; color: #FF7B00; } /* full width between the 60px margins */
+.home-philosophy .more,
+.home-projects .more { margin-top: 32px; font-size: 24px; line-height: 32px; }
 
-/* Orange rectangular underline on home section labels (#FFB200; same
-   bar-to-type proportions as the hero highlight, without the slant). */
+/* Home section labels: Futura PT Demi 30, with a #FFB200 bar (15px tall, 14px down)
+   behind the lower half of the text. The bar starts 4px left of the copy. */
 .label-hl {
   position: relative;
   z-index: 0;
   width: fit-content;
+  margin: 0 0 37px;
+  padding: 0 3px 0 4px;
+  font-size: clamp(22px, 2.34vw, 30px);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 0.8; /* 24px box at 30px, as in Figma */
 }
 .label-hl::before {
   content: "";
@@ -372,14 +395,15 @@ figcaption { font-size: 14px; color: var(--muted); margin-top: 10px; }
   z-index: -1;
   left: 0;
   right: 0;
-  top: 0.95em;
-  height: 0.3em;
+  top: 0.467em;
+  height: 0.5em;
   background: #FFB200;
 }
 
-/* Compact banner for Project / About / Contact (Figma 137:4):
-   60px between the nav and the title instead of the tall case-study spacing. */
-.site-header--compact .page-title { margin-top: 60px; }
+/* Home project cards: larger type than the Projects page grid */
+.grid-home .card h3 { font-size: 24px; line-height: 32px; }
+.grid-home .card p { font-size: 20px; line-height: 24px; }
+
 
 /* ---------- Case study: summary block, tags, share bar, loop, disclosure ---------- */
 
@@ -467,8 +491,8 @@ figcaption { font-size: 14px; color: var(--muted); margin-top: 10px; }
 .page-title .back:hover { color: #fff; }
 
 /* Case study headers: shorter than the original draft (2026-11-18) */
-.site-header:not(.site-header--compact) { padding-bottom: 56px; }
-.site-header:not(.site-header--compact) .page-title { margin-top: 40px; }
+.site-header:not(.site-header--plain) { padding-bottom: 56px; }
+.site-header:not(.site-header--plain) .page-title { margin-top: 40px; }
 
 /* Case study section headings: orange highlight bar like the home page labels (.label-hl).
    Drawn as an inline background so it follows each line when a heading wraps. */
