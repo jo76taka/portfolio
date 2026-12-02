@@ -8,9 +8,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://use.typekit.net/qah4mdm.css">
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css?v=20261129b">
+  <link rel="stylesheet" href="../css/style.css?v=20261202a">
 </head>
-<body>
+<body class="case-study">
   <header class="site-header">
     <nav class="nav" aria-label="Main">
       <a href="../index.html">Home</a>
@@ -20,7 +20,7 @@
       <a href="../contact.html">Contact</a>
     </nav>
     <div class="page-title">
-      <a class="back" href="../projects.html">← All projects</a>
+      <a class="back arrow-only" href="../projects.html" aria-label="All projects"><svg viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M313-440l224 224-57 56-320-320 320-320 57 56-224 224h487v80H313Z"/></svg></a>
       <h1>Elementals</h1>
       <p>A luxury fragrance service where scents are unlocked by real places, not bought off a shelf.</p>
     </div>
@@ -42,86 +42,99 @@
           <div><p class="label">Outcome</p><p>A full service concept and app UI for L&rsquo;Or&eacute;al Brandstorm 2026, built in a market new to our team.</p></div>
         </div>
 
-        <div class="rows facts">
-          <div class="row"><b>Role</b><span>UI/UX Design</span></div>
-          <div class="row"><b>Team</b><span>3 (Josuke Takashima, Justin Jia, Peter Wang)</span></div>
-          <div class="row"><b>Timeline</b><span>2026 · L&rsquo;Or&eacute;al Brandstorm</span></div>
-          <div class="row"><b>Domain</b><span>Luxury · Beauty</span></div>
-          <div class="row"><b>Methods</b><span><ul class="tags"><li>Market research</li><li>Service design</li><li>UI/UX design</li></ul></span></div>
-          <div class="row"><b>Tools</b><span>Figma</span></div>
+        <div class="rows skills case-facts">
+          <div class="row"><b><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>Role</b><span>UI/UX Design</span></div>
+          <div class="row"><b><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6.5 6.5-6.5s6.5 2.9 6.5 6.5"/><path d="M15.5 4.6a3.5 3.5 0 0 1 0 6.8"/><path d="M17.5 13.8c2.4.8 4 3.1 4 5.7"/></svg>Team</b><span>3 (Josuke Takashima, Justin Jia, Peter Wang)</span></div>
+          <div class="row"><b><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17"/><path d="M8 3v4"/><path d="M16 3v4"/></svg>Timeline</b><span>2026 · L&rsquo;Or&eacute;al Brandstorm</span></div>
+          <div class="row"><b><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1"/></svg>Domain</b><span>Luxury · Beauty</span></div>
+          <div class="row"><b><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.2-4.2"/></svg>Methods</b><span><ul class="tags"><li>Market research</li><li>Service design</li><li>UI/UX design</li></ul></span></div>
+          <div class="row"><b><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.1L3.5 17.2a1.8 1.8 0 0 0 2.5 2.5l5.8-5.8a4 4 0 0 0 5.1-5.4l-2.6 2.6-2.3-.5-.5-2.3z"/></svg>Tools</b><span>Figma</span></div>
         </div>
       </div>
     </section>
 
     <!-- 2 · Problem -->
-    <section class="section">
-      <div class="wrap">
-        <p class="label">The Problem:</p>
-        <h2><span class="hl">Premium in Price, Generic in Experience</span></h2>
-        <p class="lead">Luxury fragrance shopping has barely changed in decades: walk into a store, smell a few blotter strips, buy a bottle. In a market crowded with similar launches, another bottle doesn't create new emotional value.</p>
-      </div>
-    </section>
+    <div class="case-body">
+      <nav class="toc" aria-label="On this page">
+        <a href="#problem">Problem</a>
+        <a href="#insight">Insight</a>
+        <a href="#design-response">Design Response</a>
+        <a href="#why-it-works">Why It Works</a>
+        <a href="#outcome-reflection">Outcome &amp; Reflection</a>
+      </nav>
 
-    <!-- 3 · Insight -->
-    <section class="section">
-      <div class="wrap">
-        <p class="label">Insight:</p>
-        <h2><span class="hl">Luxury Defined by Experience, Not Price</span></h2>
-        <p class="lead">We were new to the European fragrance market, so we started with market research on luxury perfume: its price range, what goes into it, what makes it feel luxurious, and who it is for. The gap we found: nothing ties a scent to the places and moments it is meant to evoke. For younger consumers, a fragrance linked to a real memory is worth more than a higher price tag.</p>
-      </div>
-    </section>
+      <div class="case-sections">
+        <section class="section" id="problem">
+          <div class="wrap">
+            <p class="label">Problem:</p>
+            <h2><span class="hl">Premium in Price, Generic in Experience</span></h2>
+            <p class="lead">Luxury fragrance shopping has barely changed in decades: walk into a store, smell a few blotter strips, buy a bottle. In a market crowded with similar launches, another bottle doesn't create new emotional value.</p>
+          </div>
+        </section>
 
-    <!-- 4 · Design response -->
-    <section class="section">
-      <div class="wrap">
-        <p class="label">Design Response:</p>
-        <h2><span class="hl">Discover, Unlock, Collect</span></h2>
-        <p class="lead">The whole journey runs on a mobile phone. Its standard sensors (GPS, time, and sound) check when real-world conditions are met.</p>
-      </div>
-      <figure class="wrap-wide" style="margin-top: 48px;">
-        <img src="../images/elementals/screens.jpg" alt="Four app screens: locked Nocturne, unlocked Nocturne with Add to Cart, personal gallery, and Fujisan special edition" width="2880" height="1620">
-      </figure>
-      <div class="wrap">
-        <div class="steps">
-          <div><span class="num">01 Unlock</span><p>Each scent opens only under set conditions. Nocturne unlocks after sunset, when ambient sound is under 35 dB.</p></div>
-          <div><span class="num">02 Purchase</span><p>Once unlocked, the scent can be bought right in the app.</p></div>
-          <div><span class="num">03 Gallery</span><p>Every unlock is saved with the date and coordinates where it happened.</p></div>
-          <div><span class="num">04 Special editions</span><p>Rare scents unlock only at unique sites, like Fujisan at Mt. Fuji.</p></div>
-        </div>
-      </div>
-    </section>
+        <!-- 3 · Insight -->
+        <section class="section" id="insight">
+          <div class="wrap">
+            <p class="label">Insight:</p>
+            <h2><span class="hl">Luxury Defined by Experience, Not Price</span></h2>
+            <p class="lead">We were new to the European fragrance market, so we started with market research on luxury perfume: its price range, what goes into it, what makes it feel luxurious, and who it is for. The gap we found: nothing ties a scent to the places and moments it is meant to evoke. For younger consumers, a fragrance linked to a real memory is worth more than a higher price tag.</p>
+          </div>
+        </section>
 
-    <!-- 5 · Why it works -->
-    <section class="section">
-      <div class="wrap">
-        <p class="label">Why It Works:</p>
-        <h2><span class="hl">Built With What&rsquo;s Already in Your Pocket</span></h2>
-        <div class="list">
-          <div><h3>Feasible</h3><p>Unlocking uses standard phone features, with no extra hardware. The scents themselves are developed and produced the usual way.</p></div>
-          <div><h3>Sustainable</h3><p>Refillable bottles cut packaging waste. One standard glass bottle serves every scent; only the label and color change.</p></div>
-          <div><h3>Inclusive</h3><p>Value comes from experiences open to anyone, not from price alone. Every scent is gender-, race-, and identity-neutral.</p></div>
-          <div><h3>Scalable</h3><p>Partnerships with national parks, tourism boards, and conservation groups create location-specific editions. These partnerships encourage travel and exploration.</p></div>
-          <div><h3>Measurable</h3><p>Success is tracked by the Unlock-to-Purchase Conversion Rate: the share of users who buy within a set time after an unlock.</p></div>
-        </div>
-      </div>
-    </section>
+        <!-- 4 · Design response -->
+        <section class="section" id="design-response">
+          <div class="wrap">
+            <p class="label">Design Response:</p>
+            <h2><span class="hl">Discover, Unlock, Collect</span></h2>
+            <p class="lead">The whole journey runs on a mobile phone. Its standard sensors (GPS, time, and sound) check when real-world conditions are met.</p>
+          </div>
+          <figure class="wrap-wide" style="margin-top: 48px;">
+            <img src="../images/elementals/screens.jpg" alt="Four app screens: locked Nocturne, unlocked Nocturne with Add to Cart, personal gallery, and Fujisan special edition" width="2880" height="1620">
+          </figure>
+          <div class="wrap">
+            <div class="steps">
+              <div><span class="num">01 Unlock</span><p>Each scent opens only under set conditions. Nocturne unlocks after sunset, when ambient sound is under 35 dB.</p></div>
+              <div><span class="num">02 Purchase</span><p>Once unlocked, the scent can be bought right in the app.</p></div>
+              <div><span class="num">03 Gallery</span><p>Every unlock is saved with the date and coordinates where it happened.</p></div>
+              <div><span class="num">04 Special editions</span><p>Rare scents unlock only at unique sites, like Fujisan at Mt. Fuji.</p></div>
+            </div>
+          </div>
+        </section>
 
-    <!-- 6 · Outcome & reflection -->
-    <section class="section">
-      <div class="wrap">
-        <p class="label">Outcome &amp; Reflection:</p>
-        <h2><span class="hl">Moving Fast in Unfamiliar Territory</span></h2>
-        <div class="list">
-          <div><h3>What I Learned</h3><p>In a short time, we learned an unfamiliar market, spotted a meaningful gap, and turned it into a clear, realistic concept. It also pushed us into new ground: how technology and interaction can support a more personal kind of luxury.</p></div>
-        </div>
+        <!-- 5 · Why it works -->
+        <section class="section" id="why-it-works">
+          <div class="wrap">
+            <p class="label">Why It Works:</p>
+            <h2><span class="hl">Built With What&rsquo;s Already in Your Pocket</span></h2>
+            <div class="list">
+              <div><h3>Feasible</h3><p>Unlocking uses standard phone features, with no extra hardware. The scents themselves are developed and produced the usual way.</p></div>
+              <div><h3>Sustainable</h3><p>Refillable bottles cut packaging waste. One standard glass bottle serves every scent; only the label and color change.</p></div>
+              <div><h3>Inclusive</h3><p>Value comes from experiences open to anyone, not from price alone. Every scent is gender-, race-, and identity-neutral.</p></div>
+              <div><h3>Scalable</h3><p>Partnerships with national parks, tourism boards, and conservation groups create location-specific editions. These partnerships encourage travel and exploration.</p></div>
+              <div><h3>Measurable</h3><p>Success is tracked by the Unlock-to-Purchase Conversion Rate: the share of users who buy within a set time after an unlock.</p></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 6 · Outcome & reflection -->
+        <section class="section" id="outcome-reflection">
+          <div class="wrap">
+            <p class="label">Outcome &amp; Reflection:</p>
+            <h2><span class="hl">Moving Fast in Unfamiliar Territory</span></h2>
+            <div class="list">
+              <div><h3>What I Learned</h3><p>In a short time, we learned an unfamiliar market, spotted a meaningful gap, and turned it into a clear, realistic concept. It also pushed us into new ground: how technology and interaction can support a more personal kind of luxury.</p></div>
+            </div>
+          </div>
+        </section>
       </div>
-    </section>
+    </div>
   </main>
 
   <footer class="site-footer">
     <span>© 2026 Josuke Takashima</span>
     <a class="next" href="nada-school-festival.html">Next Project →</a>
   </footer>
-  <script src="../js/nav.js" defer></script>
+  <script src="../js/nav.js?v=20261130m" defer></script>
+  <script src="../js/toc.js?v=20261130q" defer></script>
 </body>
 </html>

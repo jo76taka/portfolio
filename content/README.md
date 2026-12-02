@@ -36,11 +36,12 @@ Each project file lists its headings at the top so this is easy to check.
 | Order | Project | Message |
 |---|---|---|
 | 1 | [myPOMO](projects/mypomo.md) | Survey data showed people don't lack time; they stall at planning. So myPOMO plans for them, and each version was redesigned from what users said. |
-| 2 | [Elementals](projects/elementals.md) | Luxury can be defined by experience rather than price: scents unlocked by real places, using only the sensors already in a phone. |
-| 3 | [77th NADA School Festival](projects/nada-school-festival.md) | Reopening the festival to everyone meant its identity had to work for two audiences at once, so I built it from one logo and tested it with both until it did. |
+| 2 | [MiLoa (SoftBank)](projects/miloa.md) | Built in a 4-week internship: a system that scores how hard each faculty's mock exam is to generate, guiding which exams the team builds next. Details confidential. |
+| 3 | [Elementals](projects/elementals.md) | Luxury can be defined by experience rather than price: scents unlocked by real places, using only the sensors already in a phone. |
+| 4 | [77th NADA School Festival](projects/nada-school-festival.md) | Reopening the festival to everyone meant its identity had to work for two audiences at once, so I built it from one logo and tested it with both until it did. |
 
 Removed from the site (2026-11-17): European Football Competitiveness (files kept, unlinked).
-Moved to Playground → Other Work, not yet written: Convertible Table, Selected Visual Work.
+Playground → Other Work (2026-11-30): Sketch (projects/sketch.html — Convertible Table, Bus Stop, Shoes; all sheets from data/sketch) and Photography (projects/photography.html — 12 photos, images/photography/).
 
 ## Across the portfolio
 

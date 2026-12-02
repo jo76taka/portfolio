@@ -10,8 +10,8 @@ team: 15 members
 year: 2022 – present
 tools: Figma, Flutter, Notion
 awards:
-  - National Grand Prix, National PC Olympiad 2022
-  - 3rd Place, Teen Apps Awards 2023
+  - 1st Prize, PC Koshien 2022
+  - 3rd Prize, Teens Apps Awards 2023
 cover: ../../images/mypomo/hero.jpg
 ---
 
@@ -26,7 +26,7 @@ Built from 817 survey responses and 57 pieces of beta feedback, myPOMO plans you
 
 **Summary block (top of page):**
 - **Problem:** People have free time but can't turn it into work. 85% of those we surveyed said so.
-- **Solution:** An app that builds your schedule from your free time, deadlines, how long each task will take, and its priority, then guides each focus session.
+- **Solution:** App that builds your schedule from your free time, deadlines, how long each task will take, and its priority, then guides each focus session.
 - **Outcome:** Two national awards. 57 pieces of beta feedback are now shaping the app.
 - Then: Role · Team · Timeline · Domain · Methods (tags) · Tools
 
@@ -105,9 +105,9 @@ myPOMO takes that decision away from the user. It builds the schedule automatica
 
 Each version started from what users told us. A sign-up survey found the problem, a beta tested the core idea, and beta feedback keeps reshaping the app.
 
-| 01 Pre-beta survey | 02 Beta release | 03 Feedback | 04 Redesign |
-|---|---|---|---|
-| **817** responses to the beta sign-up survey, on where people struggle | **β** tested auto-scheduling + focus timer | **57** requests and bug reports from users | **↻** improving the app from that feedback, ongoing |
+| 01 Pre-beta survey | 02 Feedback from beta users | 03 Redesign |
+|---|---|---|
+| **817** responses to the beta sign-up survey, on where people struggle | **57** requests and bug reports from users | **↻** improving the app from that feedback, ongoing |
 
 ### From feedback to design
 
@@ -125,7 +125,7 @@ All three responses are implemented (confirmed 2026-11-18).
 
 *Outcome & next*
 
-- **Awards.** National Grand Prix, National PC Olympiad 2022, and 3rd Place, Teen Apps Awards 2023. Both are national app development contests for high school students.
+- **Awards.** 1st Prize, PC Koshien 2022, and 3rd Prize, Teens Apps Awards 2023. Both are national app development contests for high school students.
 - **What I learned.** An app has to do two things at once: offer the features people need, and stay intuitive enough to use in as few steps as possible. Holding both together matters as much as either one.
 - **Next.** After launch, a follow-up survey will test the core claim: do users start tasks earlier and use more of their free time?
 

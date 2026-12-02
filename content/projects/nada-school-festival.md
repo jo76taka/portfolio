@@ -26,14 +26,14 @@ hero: ../../images/nada/logo-full.png
 - **Outcome:** A record 30,000+ visitors over two days, the most in the festival's history.
 - Then: Role · Team · Timeline (2023) · Domain (Education · Events) · Methods (Concept workshop, Feedback rounds (students + visitors), Logo design, Visual identity) · Tools
 
-Page structure follows myPOMO: Summary → Context → Brief → Design Response → Process (+ applications as a sub-section) → Outcome (Result / What I Learned [TODO]).
+Page structure follows myPOMO: Summary → Context → Brief → Design Response → Process (+ applications as a sub-section) → Outcome (Result / What I Learned).
 
 ## Headings only
 
 1. A Festival Reopening to Everyone
 2. Designing for Two Audiences
 3. Two Meanings in One Word
-4. Two Months of Asking Both Sides
+4. Opposite Designs Drew Out What Words Couldn't
 5. One Identity Across Every Touchpoint
 6. A Record 30,000+ Visitors in Two Days
 
@@ -71,15 +71,28 @@ The theme and the logo's concept were set together, at the leadership meeting th
 
 **Evidence:** qualitative (drawing out the committee's goals)
 
-## Two Months of Asking Both Sides
+## Opposite Designs Drew Out What Words Couldn't
 
 *Process*
 
-I gathered opinions from students and from people outside the school again and again, revising after each round, until the logo met both conditions. It took more than two months to finish.
+Asking the committee "What kind of festival do you want?" gave me words, but not everything they hoped for. So instead of only interviewing them, I showed two deliberately opposite designs and asked which one felt more appealing at a glance. Their gut reactions brought out hopes for the festival that even they hadn't noticed.
 
-> **Image placeholder:** Logo iterations, showing what changed after feedback rounds
+| 01 Ask | 02 A first logo | 03 Two opposite logos | 04 The final logo |
+|---|---|---|---|
+| I asked the members what kind of festival they wanted. Their answers became three concepts: novel, diverse, and magical. | It conveyed all three concepts, yet "something just doesn't feel right." No one could say what was missing. | A supermarket sign near my home changed its whole impression with only a new font. So I made two logos, one in a sharp font and one in a bold, round font, and asked which felt right. | A sharp font, with orange in place of bold type to carry the passion. "This is exactly the logo we were looking for!" |
 
-**Evidence:** qualitative (repeated feedback from both audiences)
+### What the two logos drew out
+
+| Sharp font | Bold, round font |
+|---|---|
+| "I prefer the sharp one because it would express a more sophisticated festival." | "The bold one would express the students' passion for the festival." |
+| **Hidden concept:** sophistication | **Hidden concept:** students' passion |
+
+Neither concept had come up when I simply asked. The final logo had to hold both, so I kept the sharp font and let color do the work of the bold one. Over more than two months, I kept gathering opinions from students and from people outside the school, revising after each round.
+
+> **Image placeholder:** The two opposite logos (sharp vs. bold font) and the final version
+
+**Evidence:** qualitative (members' reactions to two contrasting designs; quotes from the college application essay)
 
 ## One Identity Across Every Touchpoint
 
@@ -97,6 +110,8 @@ The logo carried through to merchandise, posters, the pamphlet, the website, and
 
 Over its two days, the festival drew more than 30,000 visitors, the most in its history. [TODO: What shows the banners' role? e.g. follower growth, post reach, how visitors heard about it.]
 
+**What I Learned: Design Is a Way to Lead.** A community with many opinions needs a leader, but talking about ideals isn't enough to lead it. People need a vision they can see. By giving the members designs to react to and choose between, I turned hopes they couldn't put into words into a logo, and that logo became a shared vision for all 1,200 students at the school.
+
 ---
 
 ## Notes (not for the page)
@@ -108,5 +123,7 @@ Over its two days, the festival drew more than 30,000 visitors, the most in its 
 
 **To confirm**
 - [TODO: Anything that shows the banners' effect (follower growth, reach, survey of visitors)?]
-- [TODO: Are logo iteration images available?]
+- [TODO: Images of the two opposite logos (sharp vs. bold font) and the first logo?]
+- [TODO: Essay says the final logo used a sharp font + orange; the final mark on the page shows a script "Splash!" over a yellow stroke. Confirm how to describe it.]
+- Source for Process + What I Learned: Josuke's college application essay (2026-12-01)
 - [TODO: Year: page says 2023. Confirm.]
