@@ -3,7 +3,7 @@ title: myPOMO
 subtitle: An auto-scheduling app that turns free time into focused work.
 slug: mypomo
 category: App Design · Research
-role: Co-founder / Design & Marketing Lead (leads the design team: UI/UX design; and the marketing team: pre-beta survey, beta, feedback analysis)
+role: Co-founder / Design & Marketing Lead (leads the design team: UI/UX design; and the marketing team: website, social media, pre-beta survey, beta, feedback analysis)
 domain: Productivity · Education
 methods: Survey (n = 817), Beta testing, Feedback synthesis, UI/UX design, Prototyping
 team: 15 members
@@ -25,7 +25,7 @@ cover: ../../images/mypomo/hero.jpg
 Built from 817 survey responses and 57 pieces of beta feedback, myPOMO plans your day so you can spend it working, not planning.
 
 **Summary block (top of page):**
-- **Problem:** People have free time but can't turn it into work. 85% of those we surveyed said so.
+- **Problem:** Students have free time but can't turn it into work. 85% of those we surveyed said so.
 - **Solution:** App that builds your schedule from your free time, deadlines, how long each task will take, and its priority, then guides each focus session.
 - **Outcome:** Two national awards. 57 pieces of beta feedback are now shaping the app.
 - Then: Role · Team · Timeline · Domain · Methods (tags) · Tools
@@ -46,14 +46,14 @@ Built from 817 survey responses and 57 pieces of beta feedback, myPOMO plans you
 
 *Problem*
 
-In our pre-beta survey, most people said they have free time but can't turn it into work.
+It started with my friends in high school. We had plenty we wanted to do, and the time to do it, but couldn't manage that time well enough to take it on. To see whether many people felt the same, we ran a pre-beta survey. Most said they have free time but can't turn it into work.
 
 - **85%** can't make good use of their free time
 - **39%** say they have no free time at all
 
 Note: Pre-beta survey, first analysis n = 584 (working adults n = 132, Nov 2025). Total responses now 817.
 
-**Evidence:** quantitative (survey)
+**Evidence:** qualitative (conversations with high-school friends: the need) → quantitative (survey: how many share it). Design → data direction.
 
 ## Where Time Slips Away
 

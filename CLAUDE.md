@@ -34,7 +34,7 @@
 - Hero (decided 2026-11-13; capitalised "Data" 2026-12-01): "People and Data, read together."
 - Previous / alternatives: "Grounded in people. Proven with data." (dropped: reads one-directional) /
   "Design beneath the surface." / "Human insight, tested at scale."
-- Avoid "solve" — overclaims for structural problems
+- "solve" is OK (changed 2026-12-02 by Josuke; was "avoid 'solve' — overclaims for structural problems")
 
 ## Featured project: myPOMO
 - Pomodoro-based study/task management app, team project
@@ -43,10 +43,12 @@
   57 pieces of beta feedback, used to improve the app (ongoing). No "15 design areas / 49 addressed" figures.
 - Award as shown on the site (matched to résumé 2026-12-02): 1st Prize, PC Koshien 2022
   (パソコン甲子園); 3rd Prize, Teens Apps Awards 2023 (アプリ甲子園 — use the English name "Teens Apps Awards")
+- Origin (confirmed 2026-12-02): conversations with high-school friends — plenty they wanted to do and
+  the time to do it, but couldn't manage that time to take it on; the survey then checked whether many share it
 - Started 2022. Target users: mainly students who have things they want to work on
   but can't manage their time to take them on; secondarily adults in the same situation
-- Josuke leads both the design team (UI/UX design) and the marketing team (pre-beta survey,
-  beta, feedback analysis) (confirmed 2026-11-18)
+- Josuke leads both the design team (UI/UX design) and the marketing team (website, social media, pre-beta survey,
+  beta, feedback analysis) (confirmed 2026-11-18; website & social media added 2026-12-02)
 - Scheduling inputs (confirmed 2026-11-18): free time, deadlines, estimated time to finish each task, priority
 - Not yet released → no in-app usage data; frame impact through research process
 - Make individual contribution clear without downplaying the team
