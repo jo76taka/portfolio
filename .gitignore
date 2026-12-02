@@ -1,0 +1,4 @@
+# Source materials (originals, recordings, reference PDFs) stay local.
+# Only files the site links to are published.
+data/*
+!data/Resume.pdf
